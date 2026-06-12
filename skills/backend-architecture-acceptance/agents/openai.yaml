@@ -1,0 +1,4 @@
+interface:
+  display_name: "后端架构验收"
+  short_description: "验收 AI 搭建的后端架构是否有规则、证据和稳定开发基线。"
+  default_prompt: "请使用 backend-architecture-acceptance skill，帮我验收当前项目的后端架构，并输出证据化验收报告。"
